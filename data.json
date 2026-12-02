@@ -1,9 +1,9 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-11-26T16:34:10Z",
+  "updatedAt": "2026-12-02T01:33:36Z",
   "weekend": {
-    "start": "2026-11-20",
-    "end": "2026-11-22"
+    "start": "2026-11-27",
+    "end": "2026-11-29"
   },
   "items": [
     {
@@ -11,90 +11,90 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 119318775,
-      "totalGross": 119318775,
-      "weeks": 1
-    },
-    {
-      "rank": 2,
-      "title": "I Play Rocky",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 9321567,
-      "totalGross": 10416365,
-      "weeks": 3
-    },
-    {
-      "rank": 3,
-      "title": "Ebenezer",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 7787528,
-      "totalGross": 32634348,
+      "weekendGross": 56222186,
+      "totalGross": 231195915,
       "weeks": 2
     },
     {
-      "rank": 4,
-      "title": "The Cat in the Hat",
+      "rank": 2,
+      "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 6701691,
-      "totalGross": 46970744,
+      "weekendGross": 25611325,
+      "totalGross": 38653345,
+      "weeks": 1
+    },
+    {
+      "rank": 3,
+      "title": "Hexed",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 20126427,
+      "totalGross": 32010902,
+      "weeks": 1
+    },
+    {
+      "rank": 4,
+      "title": "Ebenezer",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 8554466,
+      "totalGross": 47710060,
       "weeks": 3
     },
     {
       "rank": 5,
-      "title": "Godzilla Minus Zero",
+      "title": "I Play Rocky",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2832135,
-      "totalGross": 54696775,
-      "weeks": 3
+      "weekendGross": 6908770,
+      "totalGross": 22761798,
+      "weeks": 4
     },
     {
       "rank": 6,
-      "title": "You Can See Everything",
+      "title": "The Cat in the Hat",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2524732,
-      "totalGross": 93470379,
-      "weeks": 6
+      "weekendGross": 4351207,
+      "totalGross": 55830018,
+      "weeks": 4
     },
     {
       "rank": 7,
-      "title": "Wild Horse Nine",
+      "title": "Hershey",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2461635,
-      "totalGross": 17926101,
-      "weeks": 3
+      "weekendGross": 4063007,
+      "totalGross": 4063007,
+      "weeks": 1
     },
     {
       "rank": 8,
-      "title": "Ghost Soldier",
+      "title": "The Further Mis-Adventures of Cliff Booth",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2351420,
-      "totalGross": 12492391,
-      "weeks": 2
+      "weekendGross": 2596927,
+      "totalGross": 4102205,
+      "weeks": 1
     },
     {
       "rank": 9,
-      "title": "Ramayana",
+      "title": "Paper Tiger",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2161159,
-      "totalGross": 28505031,
+      "weekendGross": 1930093,
+      "totalGross": 3914989,
       "weeks": 3
     },
     {
       "rank": 10,
-      "title": "Wildwood",
+      "title": "Wild Horse Nine",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2127405,
-      "totalGross": 52223694,
-      "weeks": 5
+      "weekendGross": 1500664,
+      "totalGross": 20803250,
+      "weeks": 4
     }
   ]
 }
