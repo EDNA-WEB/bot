@@ -1,6 +1,6 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-07T18:44:35Z",
+  "updatedAt": "2026-12-08T17:50:16Z",
   "weekend": {
     "start": "2026-12-04",
     "end": "2026-12-06"
@@ -11,8 +11,8 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 21750000,
-      "totalGross": 267845566,
+      "weekendGross": 22140866,
+      "totalGross": 268236432,
       "weeks": 3
     },
     {
@@ -20,8 +20,8 @@
       "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 9100000,
-      "totalGross": 54232700,
+      "weekendGross": 9048365,
+      "totalGross": 54181065,
       "weeks": 2
     },
     {
@@ -29,8 +29,8 @@
       "title": "Violent Night 2",
       "year": null,
       "imdbId": null,
-      "weekendGross": 7500000,
-      "totalGross": 7500000,
+      "weekendGross": 7557565,
+      "totalGross": 7557565,
       "weeks": 1
     },
     {
@@ -38,63 +38,63 @@
       "title": "Hexed",
       "year": null,
       "imdbId": null,
-      "weekendGross": 7200000,
-      "totalGross": 41880579,
+      "weekendGross": 7025790,
+      "totalGross": 41706369,
       "weeks": 2
     },
     {
       "rank": 5,
-      "title": "Spider-Man: Brand New Day",
+      "title": "2 Aile Arasinda",
       "year": null,
       "imdbId": null,
-      "weekendGross": 5000000,
-      "totalGross": 964083404,
-      "weeks": 19
-    },
-    {
-      "rank": 6,
-      "title": "Ebenezer",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 4175000,
-      "totalGross": 54349041,
-      "weeks": 4
-    },
-    {
-      "rank": 7,
-      "title": "I Play Rocky",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 3238708,
-      "totalGross": 28273857,
-      "weeks": 5
-    },
-    {
-      "rank": 8,
-      "title": "Behemoth!",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 2700000,
-      "totalGross": 2700000,
+      "weekendGross": 5700000,
+      "totalGross": 5700000,
       "weeks": 1
     },
     {
+      "rank": 6,
+      "title": "Spider-Man: Brand New Day",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 5005119,
+      "totalGross": 964088523,
+      "weeks": 19
+    },
+    {
+      "rank": 7,
+      "title": "Ebenezer",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 4271160,
+      "totalGross": 54445201,
+      "weeks": 4
+    },
+    {
+      "rank": 8,
+      "title": "I Play Rocky",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 3205720,
+      "totalGross": 28240869,
+      "weeks": 5
+    },
+    {
       "rank": 9,
+      "title": "Behemoth!",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 2702849,
+      "totalGross": 2702849,
+      "weeks": 1
+    },
+    {
+      "rank": 10,
       "title": "Vrushakarma",
       "year": null,
       "imdbId": null,
       "weekendGross": 1750000,
       "totalGross": 1750000,
       "weeks": 1
-    },
-    {
-      "rank": 10,
-      "title": "The Cat in the Hat",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 1635000,
-      "totalGross": 58086862,
-      "weeks": 5
     }
   ]
 }
