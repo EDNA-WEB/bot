@@ -1,6 +1,6 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-08T17:50:16Z",
+  "updatedAt": "2026-12-09T20:10:59Z",
   "weekend": {
     "start": "2026-12-04",
     "end": "2026-12-06"
@@ -89,12 +89,12 @@
     },
     {
       "rank": 10,
-      "title": "Vrushakarma",
+      "title": "The Cat in the Hat",
       "year": null,
       "imdbId": null,
-      "weekendGross": 1750000,
-      "totalGross": 1750000,
-      "weeks": 1
+      "weekendGross": 1626461,
+      "totalGross": 58078323,
+      "weeks": 5
     }
   ]
 }
