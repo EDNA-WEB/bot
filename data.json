@@ -1,100 +1,100 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-09T20:10:59Z",
+  "updatedAt": "2026-12-13T21:02:16Z",
   "weekend": {
-    "start": "2026-12-04",
-    "end": "2026-12-06"
+    "start": "2026-12-11",
+    "end": "2026-12-13"
   },
   "items": [
     {
       "rank": 1,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Zero A.D.: The Birth of Christ",
       "year": null,
       "imdbId": null,
-      "weekendGross": 22140866,
-      "totalGross": 268236432,
-      "weeks": 3
+      "weekendGross": 14024467,
+      "totalGross": 14024467,
+      "weeks": 1
     },
     {
       "rank": 2,
-      "title": "Focker In-Law",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 9048365,
-      "totalGross": 54181065,
-      "weeks": 2
+      "weekendGross": 13175000,
+      "totalGross": 289855492,
+      "weeks": 4
     },
     {
       "rank": 3,
-      "title": "Violent Night 2",
+      "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 7557565,
-      "totalGross": 7557565,
-      "weeks": 1
+      "weekendGross": 6000000,
+      "totalGross": 63850480,
+      "weeks": 3
     },
     {
       "rank": 4,
       "title": "Hexed",
       "year": null,
       "imdbId": null,
-      "weekendGross": 7025790,
-      "totalGross": 41706369,
-      "weeks": 2
+      "weekendGross": 4500000,
+      "totalGross": 47836298,
+      "weeks": 3
     },
     {
       "rank": 5,
-      "title": "2 Aile Arasinda",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 5700000,
-      "totalGross": 5700000,
-      "weeks": 1
-    },
-    {
-      "rank": 6,
-      "title": "Spider-Man: Brand New Day",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 5005119,
-      "totalGross": 964088523,
-      "weeks": 19
-    },
-    {
-      "rank": 7,
       "title": "Ebenezer",
       "year": null,
       "imdbId": null,
-      "weekendGross": 4271160,
-      "totalGross": 54445201,
-      "weeks": 4
+      "weekendGross": 3575000,
+      "totalGross": 60002125,
+      "weeks": 5
+    },
+    {
+      "rank": 6,
+      "title": "Violent Night 2",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 3500000,
+      "totalGross": 13675640,
+      "weeks": 2
+    },
+    {
+      "rank": 7,
+      "title": "The Odyssey",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 3250000,
+      "totalGross": 628845435,
+      "weeks": 22
     },
     {
       "rank": 8,
-      "title": "I Play Rocky",
+      "title": "Project Hail Mary 2026 Re-release",
       "year": null,
       "imdbId": null,
-      "weekendGross": 3205720,
-      "totalGross": 28240869,
-      "weeks": 5
-    },
-    {
-      "rank": 9,
-      "title": "Behemoth!",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 2702849,
-      "totalGross": 2702849,
+      "weekendGross": 2495000,
+      "totalGross": 2495000,
       "weeks": 1
     },
     {
-      "rank": 10,
-      "title": "The Cat in the Hat",
+      "rank": 9,
+      "title": "I Play Rocky",
       "year": null,
       "imdbId": null,
-      "weekendGross": 1626461,
-      "totalGross": 58078323,
-      "weeks": 5
+      "weekendGross": 2320000,
+      "totalGross": 32162731,
+      "weeks": 6
+    },
+    {
+      "rank": 10,
+      "title": "George Michael: The Faith Tour",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 2139010,
+      "totalGross": 2139010,
+      "weeks": 1
     }
   ]
 }
