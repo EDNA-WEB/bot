@@ -1,100 +1,100 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-16T02:00:14Z",
+  "updatedAt": "2026-12-21T14:32:16Z",
   "weekend": {
-    "start": "2026-12-11",
-    "end": "2026-12-13"
+    "start": "2026-12-18",
+    "end": "2026-12-20"
   },
   "items": [
     {
       "rank": 1,
-      "title": "Zero A.D.: The Birth of Christ",
+      "title": "Avengers: Doomsday",
       "year": null,
       "imdbId": null,
-      "weekendGross": 14436128,
-      "totalGross": 14436128,
+      "weekendGross": 365000000,
+      "totalGross": 365000000,
       "weeks": 1
     },
     {
       "rank": 2,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Dune: Part Three",
       "year": null,
       "imdbId": null,
-      "weekendGross": 13365048,
-      "totalGross": 290045540,
-      "weeks": 4
+      "weekendGross": 78000000,
+      "totalGross": 78000000,
+      "weeks": 1
     },
     {
       "rank": 3,
-      "title": "Focker In-Law",
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 6001670,
-      "totalGross": 63852150,
-      "weeks": 3
-    },
-    {
-      "rank": 4,
-      "title": "Hexed",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 4508897,
-      "totalGross": 47845195,
-      "weeks": 3
-    },
-    {
-      "rank": 5,
-      "title": "Ebenezer",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 3620491,
-      "totalGross": 60047616,
+      "weekendGross": 6000000,
+      "totalGross": 301904811,
       "weeks": 5
     },
     {
-      "rank": 6,
-      "title": "Violent Night 2",
+      "rank": 4,
+      "title": "Zero A.D.: The Birth of Christ",
       "year": null,
       "imdbId": null,
-      "weekendGross": 3553140,
-      "totalGross": 13728780,
+      "weekendGross": 3206643,
+      "totalGross": 22187552,
       "weeks": 2
     },
     {
-      "rank": 7,
-      "title": "The Odyssey",
+      "rank": 5,
+      "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 3359600,
-      "totalGross": 628955035,
-      "weeks": 22
+      "weekendGross": 2700000,
+      "totalGross": 69137535,
+      "weeks": 4
+    },
+    {
+      "rank": 6,
+      "title": "Hexed",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 1700000,
+      "totalGross": 50840809,
+      "weeks": 4
+    },
+    {
+      "rank": 7,
+      "title": "Ebenezer",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 1400000,
+      "totalGross": 63141801,
+      "weeks": 6
     },
     {
       "rank": 8,
-      "title": "Project Hail Mary 2026 Re-release",
+      "title": "It's a Wonderful Life 80th Anniversary",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2608864,
-      "totalGross": 2608864,
+      "weekendGross": 1300000,
+      "totalGross": 1300000,
       "weeks": 1
     },
     {
       "rank": 9,
-      "title": "I Play Rocky",
+      "title": "Violent Night 2",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2282371,
-      "totalGross": 32125102,
-      "weeks": 6
+      "weekendGross": 750000,
+      "totalGross": 15880885,
+      "weeks": 3
     },
     {
       "rank": 10,
-      "title": "George Michael: The Faith Tour",
+      "title": "The Cat in the Hat",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2260413,
-      "totalGross": 2260413,
-      "weeks": 1
+      "weekendGross": 578000,
+      "totalGross": 60552381,
+      "weeks": 7
     }
   ]
 }
