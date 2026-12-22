@@ -1,6 +1,6 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-21T14:32:16Z",
+  "updatedAt": "2026-12-22T13:39:58Z",
   "weekend": {
     "start": "2026-12-18",
     "end": "2026-12-20"
@@ -11,8 +11,8 @@
       "title": "Avengers: Doomsday",
       "year": null,
       "imdbId": null,
-      "weekendGross": 365000000,
-      "totalGross": 365000000,
+      "weekendGross": 365317242,
+      "totalGross": 365317242,
       "weeks": 1
     },
     {
@@ -20,8 +20,8 @@
       "title": "Dune: Part Three",
       "year": null,
       "imdbId": null,
-      "weekendGross": 78000000,
-      "totalGross": 78000000,
+      "weekendGross": 78001145,
+      "totalGross": 78001145,
       "weeks": 1
     },
     {
@@ -29,8 +29,8 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 6000000,
-      "totalGross": 301904811,
+      "weekendGross": 6257681,
+      "totalGross": 302162492,
       "weeks": 5
     },
     {
@@ -38,8 +38,8 @@
       "title": "Zero A.D.: The Birth of Christ",
       "year": null,
       "imdbId": null,
-      "weekendGross": 3206643,
-      "totalGross": 22187552,
+      "weekendGross": 3301544,
+      "totalGross": 22282453,
       "weeks": 2
     },
     {
@@ -47,8 +47,8 @@
       "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2700000,
-      "totalGross": 69137535,
+      "weekendGross": 2702185,
+      "totalGross": 69139720,
       "weeks": 4
     },
     {
@@ -56,8 +56,8 @@
       "title": "Hexed",
       "year": null,
       "imdbId": null,
-      "weekendGross": 1700000,
-      "totalGross": 50840809,
+      "weekendGross": 1792568,
+      "totalGross": 50933377,
       "weeks": 4
     },
     {
@@ -65,8 +65,8 @@
       "title": "Ebenezer",
       "year": null,
       "imdbId": null,
-      "weekendGross": 1400000,
-      "totalGross": 63141801,
+      "weekendGross": 1475086,
+      "totalGross": 63216887,
       "weeks": 6
     },
     {
@@ -83,17 +83,17 @@
       "title": "Violent Night 2",
       "year": null,
       "imdbId": null,
-      "weekendGross": 750000,
-      "totalGross": 15880885,
+      "weekendGross": 761185,
+      "totalGross": 15892070,
       "weeks": 3
     },
     {
       "rank": 10,
-      "title": "The Cat in the Hat",
+      "title": "I Play Rocky",
       "year": null,
       "imdbId": null,
-      "weekendGross": 578000,
-      "totalGross": 60552381,
+      "weekendGross": 395104,
+      "totalGross": 33506086,
       "weeks": 7
     }
   ]
