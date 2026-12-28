@@ -1,9 +1,9 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-22T13:39:58Z",
+  "updatedAt": "2026-12-28T15:50:21Z",
   "weekend": {
-    "start": "2026-12-18",
-    "end": "2026-12-20"
+    "start": "2026-12-25",
+    "end": "2026-12-27"
   },
   "items": [
     {
@@ -11,90 +11,90 @@
       "title": "Avengers: Doomsday",
       "year": null,
       "imdbId": null,
-      "weekendGross": 365317242,
-      "totalGross": 365317242,
-      "weeks": 1
+      "weekendGross": 117864364,
+      "totalGross": 637183377,
+      "weeks": 2
     },
     {
       "rank": 2,
-      "title": "Dune: Part Three",
+      "title": "Jumanji: Open World",
       "year": null,
       "imdbId": null,
-      "weekendGross": 78001145,
-      "totalGross": 78001145,
+      "weekendGross": 42850000,
+      "totalGross": 42850000,
       "weeks": 1
     },
     {
       "rank": 3,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Dune: Part Three",
       "year": null,
       "imdbId": null,
-      "weekendGross": 6257681,
-      "totalGross": 302162492,
-      "weeks": 5
-    },
-    {
-      "rank": 4,
-      "title": "Zero A.D.: The Birth of Christ",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 3301544,
-      "totalGross": 22282453,
+      "weekendGross": 39300000,
+      "totalGross": 156072876,
       "weeks": 2
     },
     {
-      "rank": 5,
-      "title": "Focker In-Law",
+      "rank": 4,
+      "title": "Werwulf",
       "year": null,
       "imdbId": null,
-      "weekendGross": 2702185,
-      "totalGross": 69139720,
-      "weeks": 4
-    },
-    {
-      "rank": 6,
-      "title": "Hexed",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 1792568,
-      "totalGross": 50933377,
-      "weeks": 4
-    },
-    {
-      "rank": 7,
-      "title": "Ebenezer",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 1475086,
-      "totalGross": 63216887,
-      "weeks": 6
-    },
-    {
-      "rank": 8,
-      "title": "It's a Wonderful Life 80th Anniversary",
-      "year": null,
-      "imdbId": null,
-      "weekendGross": 1300000,
-      "totalGross": 1300000,
+      "weekendGross": 20000000,
+      "totalGross": 20000000,
       "weeks": 1
     },
     {
-      "rank": 9,
-      "title": "Violent Night 2",
+      "rank": 5,
+      "title": "The Angry Birds Movie 3",
       "year": null,
       "imdbId": null,
-      "weekendGross": 761185,
-      "totalGross": 15892070,
+      "weekendGross": 9650000,
+      "totalGross": 16900000,
+      "weeks": 1
+    },
+    {
+      "rank": 6,
+      "title": "Mr. Irrelevant",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 9500000,
+      "totalGross": 9500000,
+      "weeks": 1
+    },
+    {
+      "rank": 7,
+      "title": "The Debut",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 8038296,
+      "totalGross": 9203857,
       "weeks": 3
     },
     {
-      "rank": 10,
-      "title": "I Play Rocky",
+      "rank": 8,
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "year": null,
       "imdbId": null,
-      "weekendGross": 395104,
-      "totalGross": 33506086,
-      "weeks": 7
+      "weekendGross": 4665000,
+      "totalGross": 312733944,
+      "weeks": 6
+    },
+    {
+      "rank": 9,
+      "title": "King",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 2640000,
+      "totalGross": 2640000,
+      "weeks": 1
+    },
+    {
+      "rank": 10,
+      "title": "Focker In-Law",
+      "year": null,
+      "imdbId": null,
+      "weekendGross": 1800000,
+      "totalGross": 73140960,
+      "weeks": 5
     }
   ]
 }
