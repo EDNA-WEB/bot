@@ -1,6 +1,6 @@
 {
   "source": "boxofficemojo",
-  "updatedAt": "2026-12-28T15:50:21Z",
+  "updatedAt": "2026-12-29T14:42:18Z",
   "weekend": {
     "start": "2026-12-25",
     "end": "2026-12-27"
@@ -11,8 +11,8 @@
       "title": "Avengers: Doomsday",
       "year": null,
       "imdbId": null,
-      "weekendGross": 117864364,
-      "totalGross": 637183377,
+      "weekendGross": 117622359,
+      "totalGross": 637032645,
       "weeks": 2
     },
     {
@@ -20,8 +20,8 @@
       "title": "Jumanji: Open World",
       "year": null,
       "imdbId": null,
-      "weekendGross": 42850000,
-      "totalGross": 42850000,
+      "weekendGross": 55612087,
+      "totalGross": 55612087,
       "weeks": 1
     },
     {
@@ -38,8 +38,8 @@
       "title": "Werwulf",
       "year": null,
       "imdbId": null,
-      "weekendGross": 20000000,
-      "totalGross": 20000000,
+      "weekendGross": 20051890,
+      "totalGross": 20051890,
       "weeks": 1
     },
     {
@@ -92,8 +92,8 @@
       "title": "Focker In-Law",
       "year": null,
       "imdbId": null,
-      "weekendGross": 1800000,
-      "totalGross": 73140960,
+      "weekendGross": 1852995,
+      "totalGross": 73193955,
       "weeks": 5
     }
   ]
